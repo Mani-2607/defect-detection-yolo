@@ -1,7 +1,7 @@
 import cv2
 from ultralytics import YOLO
 
-model = YOLO("weights/best.pt")
+model = YOLO("runs/detect/train/weights/best.pt")
 cap = cv2.VideoCapture(0)
 
 while True:
