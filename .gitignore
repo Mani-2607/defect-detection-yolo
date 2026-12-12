@@ -2,4 +2,5 @@ venv/
 NEU-DET/
 dataset/
 runs/
-*.zip
+*.zipdata.yaml
+yolov8*.pt
