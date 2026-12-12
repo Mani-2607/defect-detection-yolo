@@ -1,0 +1,5 @@
+venv/
+NEU-DET/
+dataset/
+runs/
+*.zip
