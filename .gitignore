@@ -4,3 +4,4 @@ dataset/
 runs/
 *.zipdata.yaml
 yolov8*.pt
+__pycache__/
