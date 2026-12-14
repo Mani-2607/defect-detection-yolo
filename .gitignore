@@ -2,6 +2,7 @@ venv/
 NEU-DET/
 dataset/
 runs/
-*.zipdata.yaml
+*.zip
+data.yaml
 yolov8*.pt
 __pycache__/

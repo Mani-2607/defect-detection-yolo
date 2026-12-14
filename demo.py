@@ -7,6 +7,7 @@ cap = cv2.VideoCapture(0)
 while True:
     ok, frame = cap.read()
     if not ok:
+        print("No frame from camera")
         break
 
     results = model(frame, conf=0.4, verbose=False)
